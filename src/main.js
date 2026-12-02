@@ -1,3 +1,4 @@
+import './host-bridge.js';
 import './style.css';
 import * as THREE from 'three';
 import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
